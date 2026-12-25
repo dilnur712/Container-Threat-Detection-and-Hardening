@@ -1,0 +1,25 @@
+
+Scanning container: attack-lab
+[FILESYSTEM ALERT]
+Scan time: 2026-12-24T21:11:48.800315-05:00
+Container: attack-lab
+Change: C /root
+Severity: REVIEW
+[FILESYSTEM ALERT]
+Scan time: 2026-12-24T21:11:48.800352-05:00
+Container: attack-lab
+Change: A /root/.ash_history
+Severity: REVIEW
+[FILESYSTEM ALERT]
+Scan time: 2026-12-24T21:11:48.800358-05:00
+Container: attack-lab
+Change: C /tmp
+Severity: REVIEW
+[FILESYSTEM ALERT]
+Scan time: 2026-12-24T21:11:48.800363-05:00
+Container: attack-lab
+Change: A /tmp/security-test.txt
+Severity: REVIEW
+
+Scanning container: hardened-lab
+[OK] No filesystem changes detected

@@ -1,0 +1,7 @@
+[*] Container security monitoring started
+
+[SECURITY ALERT]
+Container: attack-lab
+Action: exec_start: sh 
+Severity: WARNING
+Reason: Unexpected shell execution
